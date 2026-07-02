@@ -21,4 +21,17 @@ public class DetteRepository {
     public static List<Dette> getDettes() {
         return dettes;
     }
+
+    public static Dette getDetteById(int id){
+
+    for(Dette dette : dettes){
+
+        if(dette.getId() == id){
+            return dette;
+        }
+
+    }
+
+    return null;
+}
 }

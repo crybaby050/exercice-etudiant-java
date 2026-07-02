@@ -11,6 +11,7 @@ public class Client {
     private String nom;
     private int age;
     private List<Dette> dettes = new ArrayList<>();
+    private List<Paiement> paiements = new ArrayList<>();
 
     public Client(int id, String telephone, String nom, int age) {
         this.id = id;
@@ -42,6 +43,15 @@ public class Client {
     public void setMatricule(String m)     { this.telephone = m; }
     public void setNom(String nom)         { this.nom = nom; }
     public void setAge(int age)            { this.age = age; }
+
+    public List<Paiement> getPaiements() {
+    return paiements;
+}
+
+    public void ajouterPaiement(Paiement paiement) {
+        paiements.add(paiement);
+    }
+
 
     public void toChaine() {
         System.out.println("id=" + this.id + ", telephone=" + this.telephone + ", nom=" + this.nom + ", age=" + this.age);

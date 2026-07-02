@@ -15,5 +15,9 @@ public class DetteService {
         return DetteRepository.getDettes();
     }
 
+    public static Dette findDetteById(int id){
+    return DetteRepository.getDetteById(id);
+}
+
 
 }
